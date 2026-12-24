@@ -141,7 +141,7 @@ En esa lista se publican **solo los equipos**, sin identificar al veterano ni mo
 
 La web muestra nombres, recuentos y medias de edad. Los documentos de identidad, teléfonos, correos, fechas de nacimiento y notas personales permanecen en el CSV; no copiarlos a `dist/` ni al HTML.
 
-Mantener la página de horarios sin enlazar desde `dist/index.html` hasta que el organizador pida cambiarlo. Conservar `dist/index2.html`, la portada anterior.
+La página de horarios ya está enlazada desde `dist/index.html`, tanto en el menú «Horarios» como en el botón de la sección de resumen, por petición del organizador. Conservar estos accesos y `dist/index2.html`, la portada anterior.
 
 Los cambios de jugadores no modifican por sí mismos los horarios: siguen siendo cuatro equipos, seis partidos y dos cuartos de doce minutos a reloj corrido, con dos minutos entre cuartos y cuatro entre partidos.
 

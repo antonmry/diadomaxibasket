@@ -23,6 +23,7 @@ const english = {
   schedule_label: 'Saturday 26 · Parga Pondal',
   schedule_title: 'The morning’s plan.',
   schedule_copy: 'Basketball and time together afterwards. Here is the schedule:',
+  schedule_details: 'View schedule and teams',
   arrival: 'Welcome',
   games: 'Games begin',
   vermouth: 'Vermouth session + “prize” giving at A Bombonera',
