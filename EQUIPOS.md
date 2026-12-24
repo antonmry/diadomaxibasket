@@ -13,7 +13,7 @@ Hay **27 jugadores distintos**. El CSV contiene 28 inscripciones porque Daniel F
 | Equipo | Identificador HTML | Jugadores | Edad media el día del torneo |
 | --- | --- | ---: | ---: |
 | Lakers/Celtics | `equipo-a` | 7 | 48,9 |
-| Xiria Azul | `equipo-b` | 6 | 48,7 |
+| Xiria Verde | `equipo-b` | 6 | 48,7 |
 | Xiria Branco | `equipo-c` | 7 | 49,6 |
 | Cavs/Warriors | `equipo-d` | 7 | 44,4 |
 
@@ -28,7 +28,7 @@ Estas cifras son una fotografía del reparto actual: deben actualizarse después
 
 **Senén Casal llegará tarde y debe permanecer en un equipo de siete.** Está en Xiria Branco, cuyo primer partido empieza a las 10:30. No reducir su equipo a seis para completar otro.
 
-El club de origen sirve como contexto, pero no obliga a colocar a alguien en un equipo concreto. Los nombres Xiria Azul y Xiria Branco tampoco imponen exclusividad de procedencia.
+El club de origen sirve como contexto, pero no obliga a colocar a alguien en un equipo concreto. Los nombres Xiria Verde y Xiria Branco tampoco imponen exclusividad de procedencia.
 
 Las medias de edad son orientativas. No hay información suficiente sobre nivel de juego, posiciones o altura para asegurar un equilibrio deportivo por esos criterios.
 
@@ -47,7 +47,7 @@ Es el grupo de la pachanga de Laracha identificado mediante referencias a Lakers
 
 Mantener este bloque cuando sea posible. No interpretar automáticamente futuras notas como «NBA» como una petición de entrar aquí: hace falta contexto para identificar el grupo.
 
-## Xiria Azul
+## Xiria Verde
 
 **Plantilla:** Alejandro Montañés; Antón María Rodríguez Yuste; Carlos Limideiro Lavandeira; Martín Fabián García Quiroga; Miguel Facal Vázquez; Primitivo X. Reguera Rodríguez.
 
@@ -60,7 +60,7 @@ Los seis indican Basket Xiria como club de origen. El núcleo responde a estas p
 
 **Preferencia pendiente:** Alejandro no coincide con Marcos Molk, que permanece en Xiria Branco. Se propuso intercambiar a Marcos y Martín, pero **ese intercambio no se realizó**.
 
-Con seis jugadores, Azul es el primer destino razonable para una nueva inscripción sin preferencias: permitiría alcanzar siete por equipo sin mover a nadie. Si la nueva persona pide otro grupo, revisar esa petición antes de asignarla por número.
+Con seis jugadores, Verde es el primer destino razonable para una nueva inscripción sin preferencias: permitiría alcanzar siete por equipo sin mover a nadie. Si la nueva persona pide otro grupo, revisar esa petición antes de asignarla por número.
 
 ## Xiria Branco
 
@@ -72,7 +72,7 @@ El grupo se articuló alrededor de las preferencias de Adrián y, originalmente,
 - Marcos Molk indicó «indiferente». Su ubicación respeta la petición de Adrián, aunque deja pendiente la de Alejandro.
 - Senén no indicó compañeros en el CSV; su restricción posterior es estar en una plantilla de siete porque llegará tarde.
 - Jesús Javier Freire indicó «Calquera compañeiro» y Marcos Segade no indicó preferencias.
-- Carlos Taibo indicó «dame igual». Entró inicialmente en Azul y pasó a Branco para mantener siete junto a Senén.
+- Carlos Taibo indicó «dame igual». Entró inicialmente en Verde y pasó a Branco para mantener siete junto a Senén.
 - Francisco Javier no pidió personas concretas, sino compañeros más jóvenes y altos. El organizador permitió flexibilizar esta preferencia y después pidió moverlo de Cavs a un Xiria. Está en Branco; no usar su petición original para deshacer ese movimiento.
 
 Juan Luis y Cristian estuvieron en Branco, pero el organizador pidió expresamente pasarlos a Cavs/Warriors. Conservar el reparto actual como referencia.
@@ -92,13 +92,13 @@ Cristian, que indicó «No tengo problema», y Juan Luis llegaron por decisión 
 
 Juan Luis había pedido a Adrián y Marcos Molk. Esa preferencia **no se cumple en el reparto actual**, por el traslado posterior solicitado por el organizador. No presentarla como satisfecha ni devolverlo automáticamente a Branco al volver a leer el CSV.
 
-Francisco Javier ya no pertenece a Cavs: pasó a Xiria Branco. Carlos Taibo pasó de Azul a Branco para conservar allí siete jugadores tras esos movimientos.
+Francisco Javier ya no pertenece a Cavs: pasó a Xiria Branco. Carlos Taibo pasó de Verde a Branco para conservar allí siete jugadores tras esos movimientos.
 
 ## Cómo incorporar a un nuevo jugador
 
 1. Comprobar si ya existe una inscripción de esa persona. Contrastar el nombre del participante y, cuando haga falta, los datos identificativos del CSV; no deduplicar solo porque dos personas compartan nombre.
 2. Leer el campo de preferencias. Distinguir entre una persona concreta, un grupo identificado, una petición genérica de Xiria y una inscripción sin restricciones.
-3. Partir de las plantillas actuales y de las decisiones recogidas arriba. Si no hay preferencias, priorizar completar Xiria Azul, que actualmente tiene seis.
+3. Partir de las plantillas actuales y de las decisiones recogidas arriba. Si no hay preferencias, priorizar completar Xiria Verde, que actualmente tiene seis.
 4. Si hace falta redistribuir, comprobar las preferencias de todos los afectados. Conservar las parejas y bloques descritos, y mantener a Senén en un equipo de siete. Una persona sin preferencias concretas puede facilitar el ajuste, pero no debe provocar que otro equipo quede demasiado corto.
 5. Si dos peticiones compiten, explicar qué se conserva y qué queda sin cumplir. No afirmar que se respetan todas si se está separando a alguien de un compañero solicitado.
 6. Incorporar la inscripción al CSV respetando sus **23 columnas** y las filas existentes. Mantener los datos de consentimiento en sus campos; no desplazar columnas por un dato duplicado o ausente.
@@ -128,7 +128,7 @@ El saque inicial corresponde al equipo cuyo jugador más veterano sea de mayor e
 Actualizar la lista `serve-priority` del reglamento después de cualquier cambio que altere este orden. Actualmente es:
 
 1. Xiria Branco.
-2. Xiria Azul.
+2. Xiria Verde.
 3. Lakers/Celtics.
 4. Cavs/Warriors.
 
@@ -142,4 +142,4 @@ Mantener la página de horarios sin enlazar desde `dist/index.html` hasta que el
 
 Los cambios de jugadores no modifican por sí mismos los horarios: siguen siendo cuatro equipos, seis partidos y dos cuartos de doce minutos a reloj corrido, con dos minutos entre cuartos y cuatro entre partidos.
 
-El organizador pidió que Lakers/Celtics juegue dos partidos seguidos en lugar de Xiria Branco. El orden actual deja los consecutivos de Lakers/Celtics a las 11:30 y 12:00, y los de Cavs/Warriors a las 10:30 y 11:00. Xiria Branco y Xiria Azul no juegan partidos consecutivos. Conservar el primer partido de Branco a las 10:30 al ajustar el horario.
+El organizador pidió que Lakers/Celtics juegue dos partidos seguidos en lugar de Xiria Branco. El orden actual deja los consecutivos de Lakers/Celtics a las 11:30 y 12:00, y los de Cavs/Warriors a las 10:30 y 11:00. Xiria Branco y Xiria Verde no juegan partidos consecutivos. Conservar el primer partido de Branco a las 10:30 al ajustar el horario.
