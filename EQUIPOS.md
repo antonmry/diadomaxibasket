@@ -141,3 +141,5 @@ La web muestra nombres, recuentos y medias de edad. Los documentos de identidad,
 Mantener la página de horarios sin enlazar desde `dist/index.html` hasta que el organizador pida cambiarlo. Conservar `dist/index2.html`, la portada anterior.
 
 Los cambios de jugadores no modifican por sí mismos los horarios: siguen siendo cuatro equipos, seis partidos y dos cuartos de doce minutos a reloj corrido, con dos minutos entre cuartos y cuatro entre partidos.
+
+El organizador pidió que Lakers/Celtics juegue dos partidos seguidos en lugar de Xiria Branco. El orden actual deja los consecutivos de Lakers/Celtics a las 11:30 y 12:00, y los de Cavs/Warriors a las 10:30 y 11:00. Xiria Branco y Xiria Azul no juegan partidos consecutivos. Conservar el primer partido de Branco a las 10:30 al ajustar el horario.
