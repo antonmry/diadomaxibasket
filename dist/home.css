@@ -61,7 +61,7 @@ h2 { font-size: clamp(2.75rem, 5vw, 4.25rem); line-height: 1; letter-spacing: -.
 .timetable h3 { font-size: 1.75rem; line-height: 1.1; margin: 0; }
 .vermouth-venue { margin-bottom: clamp(52px, 7vw, 88px); scroll-margin-top: 24px; }
 .vermouth-card { display: grid; grid-template-columns: 240px minmax(0, 1fr); align-items: center; gap: 36px; padding: 36px; background: #eaf0e5; border: 1px solid var(--line); }
-.vermouth-logo { display: flex; align-items: center; justify-content: center; background: white; padding: 24px; }
+.vermouth-logo { display: flex; align-items: center; justify-content: center; padding: 0; }
 .vermouth-logo img { width: 100%; height: auto; }
 .vermouth-details .eyebrow { color: var(--green); margin: 0 0 12px; }
 .vermouth-details h2 { font-size: clamp(2rem, 4vw, 3.25rem); margin: 0 0 16px; }
