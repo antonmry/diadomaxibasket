@@ -8,12 +8,12 @@ Guía para mantener el reparto del Día do Maxibasket del **26 de diciembre de 2
 - Plantillas publicadas, horarios, medias de edad y prioridad de saque: [dist/horarios.html](dist/horarios.html).
 - Presentación de la página: [dist/horarios.css](dist/horarios.css); estilos compartidos en [dist/home.css](dist/home.css).
 
-Hay **27 jugadores distintos**. El CSV contiene 28 inscripciones porque Daniel Fernández Sanjurjo aparece dos veces: debe contarse una sola persona.
+Hay **28 jugadores distintos**. El CSV contiene 29 inscripciones porque Daniel Fernández Sanjurjo aparece dos veces: debe contarse una sola persona.
 
 | Equipo | Identificador HTML | Jugadores | Edad media el día del torneo |
 | --- | --- | ---: | ---: |
 | Lakers/Celtics | `equipo-a` | 7 | 48,9 |
-| Xiria Verde | `equipo-b` | 6 | 48,7 |
+| Xiria Verde | `equipo-b` | 7 | 47,6 |
 | Xiria Branco | `equipo-c` | 7 | 49,6 |
 | Cavs/Warriors | `equipo-d` | 7 | 44,4 |
 
@@ -49,18 +49,19 @@ Mantener este bloque cuando sea posible. No interpretar automáticamente futuras
 
 ## Xiria Verde
 
-**Plantilla:** Alejandro Montañés; Antón María Rodríguez Yuste; Carlos Limideiro Lavandeira; Martín Fabián García Quiroga; Miguel Facal Vázquez; Primitivo X. Reguera Rodríguez.
+**Plantilla:** Alejandro Montañés; Antón María Rodríguez Yuste; Carlos Limideiro Lavandeira; Martín Fabián García Quiroga; Miguel Facal Vázquez; Primitivo X. Reguera Rodríguez; Ramiro Contreras Garabote.
 
-Los seis indican Basket Xiria como club de origen. El núcleo responde a estas preferencias:
+Los siete indican Basket Xiria como club de origen. El núcleo responde a estas preferencias:
 
 - Alejandro pidió a Antón, Carlos Limideiro, Primitivo y Marcos Molk. Coincide con los tres primeros.
 - Miguel Facal pidió jugar con los veteranos del Xiria.
 - Primitivo indicó Basket Xiria.
 - Antón, Carlos Limideiro y Martín no indicaron compañeros concretos.
+- Ramiro Contreras Garabote no indicó preferencias. Se incorporó a Verde para completar siete jugadores sin redistribuir a nadie.
 
 **Preferencia pendiente:** Alejandro no coincide con Marcos Molk, que permanece en Xiria Branco. Se propuso intercambiar a Marcos y Martín, pero **ese intercambio no se realizó**.
 
-Con seis jugadores, Verde es el primer destino razonable para una nueva inscripción sin preferencias: permitiría alcanzar siete por equipo sin mover a nadie. Si la nueva persona pide otro grupo, revisar esa petición antes de asignarla por número.
+Con la incorporación de Ramiro, los cuatro equipos tienen siete jugadores. Ya no hay una vacante prioritaria en Verde: para futuras altas, revisar las preferencias y el equilibrio del reparto.
 
 ## Xiria Branco
 
@@ -98,7 +99,7 @@ Francisco Javier ya no pertenece a Cavs: pasó a Xiria Branco. Carlos Taibo pas�
 
 1. Comprobar si ya existe una inscripción de esa persona. Contrastar el nombre del participante y, cuando haga falta, los datos identificativos del CSV; no deduplicar solo porque dos personas compartan nombre.
 2. Leer el campo de preferencias. Distinguir entre una persona concreta, un grupo identificado, una petición genérica de Xiria y una inscripción sin restricciones.
-3. Partir de las plantillas actuales y de las decisiones recogidas arriba. Si no hay preferencias, priorizar completar Xiria Verde, que actualmente tiene seis.
+3. Partir de las plantillas actuales y de las decisiones recogidas arriba. Si no hay preferencias, priorizar el equipo con menos jugadores. Actualmente los cuatro tienen siete; valorar afinidades y ajustes posibles manteniendo las restricciones de asistencia.
 4. Si hace falta redistribuir, comprobar las preferencias de todos los afectados. Conservar las parejas y bloques descritos, y mantener a Senén en un equipo de siete. Una persona sin preferencias concretas puede facilitar el ajuste, pero no debe provocar que otro equipo quede demasiado corto.
 5. Si dos peticiones compiten, explicar qué se conserva y qué queda sin cumplir. No afirmar que se respetan todas si se está separando a alguien de un compañero solicitado.
 6. Incorporar la inscripción al CSV respetando sus **23 columnas** y las filas existentes. Mantener los datos de consentimiento en sus campos; no desplazar columnas por un dato duplicado o ausente.
@@ -118,6 +119,8 @@ Los nombres pueden estar en mayúsculas o tener diferencias entre el campo del p
 ### Edades medias
 
 Calcular la edad cumplida de cada jugador el **26 de diciembre de 2026**, teniendo en cuenta si su cumpleaños ya ha pasado ese día. Hacer la media de esas edades y mostrar una cifra decimal con coma en la web.
+
+Usar la fecha completa del participante (`Data nacemento`); el campo administrativo `Data de nacemento` puede contener solo el año. No inventar el día y mes que falten.
 
 El recuento y la media están en la cabecera de cada tarjeta de equipo; la media usa la clase `team-age`. Son valores estáticos: cambiar una plantilla no los recalcula automáticamente.
 
