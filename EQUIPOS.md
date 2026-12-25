@@ -8,13 +8,13 @@ Guía para mantener el reparto del Día do Maxibasket del **26 de diciembre de 2
 - Plantillas publicadas, horarios, medias de edad y prioridad de saque: [dist/horarios.html](dist/horarios.html).
 - Presentación de la página: [dist/horarios.css](dist/horarios.css); estilos compartidos en [dist/home.css](dist/home.css).
 
-Hay **28 jugadores distintos**. El CSV contiene 29 inscripciones porque Daniel Fernández Sanjurjo aparece dos veces: debe contarse una sola persona.
+Hay **29 jugadores distintos**. El CSV contiene 30 inscripciones porque Daniel Fernández Sanjurjo aparece dos veces: debe contarse una sola persona.
 
 | Equipo | Identificador HTML | Jugadores | Edad media el día del torneo |
 | --- | --- | ---: | ---: |
 | Lakers/Celtics | `equipo-a` | 7 | 48,9 |
 | Xiria Verde | `equipo-b` | 7 | 47,6 |
-| Xiria Branco | `equipo-c` | 7 | 49,6 |
+| Xiria Branco | `equipo-c` | 8 | 48,4 |
 | Cavs/Warriors | `equipo-d` | 7 | 44,4 |
 
 Estas cifras son una fotografía del reparto actual: deben actualizarse después de cada incorporación o movimiento.
@@ -26,7 +26,7 @@ Estas cifras son una fotografía del reparto actual: deben actualizarse después
 3. Mantener plantillas equilibradas alrededor de siete jugadores. El formato inicial contempla siete ± uno; evitar que los ajustes dejen un equipo con cinco.
 4. Usar jugadores sin preferencias concretas para completar equipos, procurando hacer pocos cambios.
 
-**Senén Casal llegará tarde y debe permanecer en un equipo de siete.** Está en Xiria Branco, cuyo primer partido empieza a las 10:30. No reducir su equipo a seis para completar otro.
+**Senén Casal llegará muy tarde.** El organizador pidió incorporar a Jose Antonio Varela Amado a su equipo, Xiria Branco, que ahora tiene **ocho jugadores**. Esta decisión posterior sustituye el objetivo anterior de una plantilla de siete: no deshacer el refuerzo para volver automáticamente a siete. Su primer partido empieza a las 10:30.
 
 El club de origen sirve como contexto, pero no obliga a colocar a alguien en un equipo concreto. Los nombres Xiria Verde y Xiria Branco tampoco imponen exclusividad de procedencia.
 
@@ -61,20 +61,22 @@ Los siete indican Basket Xiria como club de origen. El núcleo responde a estas 
 
 **Preferencia pendiente:** Alejandro no coincide con Marcos Molk, que permanece en Xiria Branco. Se propuso intercambiar a Marcos y Martín, pero **ese intercambio no se realizó**.
 
-Con la incorporación de Ramiro, los cuatro equipos tienen siete jugadores. Ya no hay una vacante prioritaria en Verde: para futuras altas, revisar las preferencias y el equilibrio del reparto.
+Verde quedó completo con la incorporación de Ramiro y mantiene siete jugadores. No tratarlo como un equipo con una vacante automática: para futuras altas, revisar las preferencias y el reparto actual de la tabla.
 
 ## Xiria Branco
 
-**Plantilla:** Adrián García Pérez; Carlos Taibo Rey; Francisco Javier Garcia Bolon; Jesus Javier Freire Periscal; Marcos Diaz Molk; Marcos Segade Seoane; Senén Casal Vázquez.
+**Plantilla:** Adrián García Pérez; Carlos Taibo Rey; Francisco Javier Garcia Bolon; Jesus Javier Freire Periscal; Jose Antonio Varela Amado; Marcos Diaz Molk; Marcos Segade Seoane; Senén Casal Vázquez.
 
 El grupo se articuló alrededor de las preferencias de Adrián y, originalmente, Juan Luis:
 
 - Adrián pidió jugar con Marcos Molk, Senén y Juan Luis, además de David Casal. Actualmente conserva a Marcos y Senén.
 - Marcos Molk indicó «indiferente». Su ubicación respeta la petición de Adrián, aunque deja pendiente la de Alejandro.
-- Senén no indicó compañeros en el CSV; su restricción posterior es estar en una plantilla de siete porque llegará tarde.
+- Senén no indicó compañeros en el CSV. Su llegada muy tardía motivó que el organizador reforzara Branco con Jose Antonio y ampliara su plantilla a ocho.
 - Jesús Javier Freire indicó «Calquera compañeiro» y Marcos Segade no indicó preferencias.
 - Carlos Taibo indicó «dame igual». Entró inicialmente en Verde y pasó a Branco para mantener siete junto a Senén.
 - Francisco Javier no pidió personas concretas, sino compañeros más jóvenes y altos. El organizador permitió flexibilizar esta preferencia y después pidió moverlo de Cavs a un Xiria. Está en Branco; no usar su petición original para deshacer ese movimiento.
+
+- Jose Antonio Varela Amado fue asignado a Branco por petición expresa del organizador para reforzar el equipo de Senén. Esta decisión posterior prevalece sobre su preferencia original de coincidir con José Ramón Carballido y Pablo Moreira, que siguen en Lakers/Celtics. También menciona «Fabián de Sísamo» y «Adrián Perez», sin una correspondencia confirmada con los nombres completos del CSV; no dar por satisfechas esas preferencias ni identificar automáticamente a esas personas.
 
 Juan Luis y Cristian estuvieron en Branco, pero el organizador pidió expresamente pasarlos a Cavs/Warriors. Conservar el reparto actual como referencia.
 
@@ -99,10 +101,10 @@ Francisco Javier ya no pertenece a Cavs: pasó a Xiria Branco. Carlos Taibo pas�
 
 1. Comprobar si ya existe una inscripción de esa persona. Contrastar el nombre del participante y, cuando haga falta, los datos identificativos del CSV; no deduplicar solo porque dos personas compartan nombre.
 2. Leer el campo de preferencias. Distinguir entre una persona concreta, un grupo identificado, una petición genérica de Xiria y una inscripción sin restricciones.
-3. Partir de las plantillas actuales y de las decisiones recogidas arriba. Si no hay preferencias, priorizar el equipo con menos jugadores. Actualmente los cuatro tienen siete; valorar afinidades y ajustes posibles manteniendo las restricciones de asistencia.
-4. Si hace falta redistribuir, comprobar las preferencias de todos los afectados. Conservar las parejas y bloques descritos, y mantener a Senén en un equipo de siete. Una persona sin preferencias concretas puede facilitar el ajuste, pero no debe provocar que otro equipo quede demasiado corto.
+3. Partir de las plantillas actuales y de las decisiones recogidas arriba. Si no hay preferencias, priorizar el equipo con menos jugadores según la tabla actual, valorando afinidades y ajustes posibles y manteniendo las restricciones de asistencia.
+4. Si hace falta redistribuir, comprobar las preferencias de todos los afectados. Conservar las parejas y bloques descritos, y mantener el refuerzo de Branco por la llegada muy tardía de Senén, según la decisión recogida arriba. Una persona sin preferencias concretas puede facilitar el ajuste, pero no debe provocar que otro equipo quede demasiado corto.
 5. Si dos peticiones compiten, explicar qué se conserva y qué queda sin cumplir. No afirmar que se respetan todas si se está separando a alguien de un compañero solicitado.
-6. Incorporar la inscripción al CSV respetando sus **23 columnas** y las filas existentes. Mantener los datos de consentimiento en sus campos; no desplazar columnas por un dato duplicado o ausente.
+6. Incorporar la inscripción al CSV respetando sus **23 columnas** y las filas existentes. Mantener los datos de consentimiento en sus campos; no desplazar columnas por un dato duplicado o ausente. Dejar vacíos los campos no facilitados, sin inventar sus valores.
 7. Actualizar la plantilla, el recuento y los datos derivados de todos los equipos afectados en la web. Actualizar también este documento.
 
 Los nombres pueden estar en mayúsculas o tener diferencias entre el campo del participante y el nombre de registro. Para buscar coincidencias, normalizar espacios, mayúsculas y tildes; contrastar posibles erratas con el resto de datos. En el reparto actual se usan **Guillermo Almeida Salleres** frente a «Almieda» y **Manuel Cambón Rabuñal** frente a «Camdon», corroborados por el nombre de registro y, en el primer caso, las preferencias cruzadas.
